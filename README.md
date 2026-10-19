@@ -4,7 +4,7 @@
 
 [Personal Site](https://airjan-airlines.github.io) | [LinkedIn](https://www.linkedin.com/in/arjun-builds/) | desikan [@] mit [dot] edu
 
-Hi there! I'm Arjun. I'm a ML researcher-student and DS and CS double major in love with representation learning and time series methods.
+Hi there! I'm Arjun. I'm a ML researcher-student and DS major in love with representation learning and time series methods.
 
 Right now, I'm working on developing stock embeddings at MIT CSAIL and tactile feedback models at Johns Hopkins. At CSAIL, I'm also focused on some AI engineering work, integrating agent swarm intelligence into a full stack lab project and its contrastive learning pipeline. Recently, I joined Apart Research's Secure Program Synthesis fellowship, working with Theorem.dev on specification synthesis and program verification.
 
