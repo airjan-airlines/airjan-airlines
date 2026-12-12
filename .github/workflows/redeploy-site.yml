@@ -1,0 +1,21 @@
+# Rebuilds the personal site (which renders this README) whenever it changes.
+# Needs a VERCEL_DEPLOY_HOOK secret: Vercel → project → Settings → Git → Deploy Hooks.
+name: Redeploy personal site
+on:
+  push:
+    branches: [main]
+    paths: [README.md]
+  workflow_dispatch:
+jobs:
+  redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::warning::VERCEL_DEPLOY_HOOK secret is not set; skipping redeploy."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK"
