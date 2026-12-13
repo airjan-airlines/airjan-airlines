@@ -18,7 +18,7 @@ in terms of "real" jobs worked:
 - summer 2025: data science intern @ [local county] health department
 
 a few of my coolest projects: 
-- [maximize](https://github.com/airjan-airlines/rust-optimization): free agents propose changes to rust codebase, verified equivalent
+- [maximize](https://github.com/airjan-airlines/rust-optimization): agents propose performance optimizations to rust codebase, verified equivalent
 - [glitch market](https://github.com/airjan-airlines/glitch-market): trustless base sopolia protocol for selling speed run glitches
 - [forgeqb](https://forge-qb.com): trivia adaptive learning served to 500+ users back in high school
 
